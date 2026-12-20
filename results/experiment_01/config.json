@@ -1,0 +1,15 @@
+{
+    "assets_count": 30,
+    "population_size": 100,
+    "generations_configured": 200,
+    "generations_executed": 0,
+    "min_assets": 5,
+    "max_assets": 10,
+    "min_weight": 0.05,
+    "max_weight": 0.3,
+    "mutation_rate": 0.1,
+    "mutation_std": 0.02,
+    "asset_mutation_rate": 0.1,
+    "risk_free_rate": 0.0,
+    "trading_days": 252
+}
